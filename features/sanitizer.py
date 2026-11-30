@@ -8,7 +8,7 @@ from features import BaseAutoAddedCog
 from utilitaires import Embed, ButtonModal, fail
 from utilitaires.config import config
 from utilitaires.decorateurs import logger
-from utilitaires.json import Transaction, JsonStore
+from utilitaires.json_wrapper import Transaction, JsonStore
 
 RENDERS = Transaction(JsonStore(config.get('SANITIZER_RENDER', 'sanitize_render.json')))
 EXCEPTIONS = Transaction(JsonStore(config.get('SANITIZER_WHITELIST', 'sanitize_whitelist.json')))

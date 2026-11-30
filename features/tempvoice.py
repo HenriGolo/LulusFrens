@@ -5,7 +5,7 @@ import discord
 from features import BaseAutoAddedCog
 from utilitaires import Embed
 from utilitaires.config import config
-from utilitaires.json import JsonStore, Transaction
+from utilitaires.json_wrapper import JsonStore, Transaction
 
 
 class TempVoice(BaseAutoAddedCog):
